@@ -326,9 +326,9 @@ chat_server.py
 │   ├── __init__()              # Initialize server
 │   ├── start()                 
 │   ├── _handle_client()        # Per-client thread
-│   ├── _handle_login()         # Login validation
+│   ├── _handle_login()         
 │   ├── _process_message()      # Command routing
-│   ├── _broadcast()            # Send to all clients
+│   ├── _broadcast()            
 │   ├── _send_to_client()      
 │   ├── _handle_disconnect()    # Cleanup on disconnect
 │   ├── _check_idle_timeouts()  # Background timeout checker
@@ -352,7 +352,6 @@ test_client.py
 # Find your local IP
 ifconfig | grep "inet " | grep -v 127.0.0.1
 
-# Start server
 python3 chat_server.py
 
 # Clients connect using your IP
