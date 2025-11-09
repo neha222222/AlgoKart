@@ -20,12 +20,11 @@ A lightweight, real-time TCP chat server built from scratch using only Python's 
 
 ### DEMO
 
-
+https://github.com/user-attachments/assets/7f22ca98-4b4b-4503-b717-39e7592a6681
 
 ## Requirements
 
 - Python 3.6 or higher
-- No external dependencies 
 
 ## Quick Start
 
