@@ -12,7 +12,7 @@ A lightweight, real-time TCP chat server built from scratch using only Python's 
 - Disconnect notifications
 - Configurable port via environment variable
 
-### Must Features
+### Bonus Features
 - **WHO**: List all active users
 - **DM**: Private direct messages between users
 - **PING/PONG**: Heartbeat for connection testing
