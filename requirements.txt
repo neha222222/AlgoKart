@@ -1,0 +1,9 @@
+# No external dependencies required
+# This project uses only Python standard library:
+# - socket: TCP/IP networking
+# - threading: Concurrent client handling
+# - time: Timestamps and delays
+# - os: Environment variables
+
+# Minimum Python version: 3.6+
+
